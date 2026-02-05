@@ -1,0 +1,5 @@
+/Users/satngoun/Projects/StaffManagement/obj/Debug/net6.0/StaffManagement.csproj.AssemblyReference.cache
+/Users/satngoun/Projects/StaffManagement/obj/Debug/net6.0/StaffManagement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/satngoun/Projects/StaffManagement/obj/Debug/net6.0/StaffManagement.csproj.CoreCompileInputs.cache
+/Users/satngoun/Projects/StaffManagement/obj/Debug/net6.0/StaffManagement.MvcApplicationPartsAssemblyInfo.cs
+/Users/satngoun/Projects/StaffManagement/obj/Debug/net6.0/StaffManagement.MvcApplicationPartsAssemblyInfo.cache

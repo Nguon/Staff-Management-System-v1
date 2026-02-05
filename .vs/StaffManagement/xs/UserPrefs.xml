@@ -1,0 +1,44 @@
+﻿<Properties StartupConfiguration="{C984EC23-FB1E-4626-AA34-83ECDAF9CABD}|Default">
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.StaffManagement PreferredExecutionTarget="/Applications/Google Chrome.app" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Models/staffInfo.cs">
+    <Files>
+      <File FileName="appsettings.json" Line="1" Column="1" />
+      <File FileName="Controllers/StaffController.cs" Line="17" Column="10" />
+      <File FileName="Models/staffInfo.cs" Line="21" Column="1" />
+      <File FileName="Program.cs" />
+      <File FileName="Data/AppDbContext.cs" Line="19" Column="1" />
+      <File FileName="DTOs/StaffInfoDto.cs" Line="13" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="StaffManagement" expanded="True">
+            <Node name="StaffManagement" expanded="True" selected="True">
+              <Node name="Controllers" expanded="True" />
+              <Node name="Data" expanded="True" />
+              <Node name="DTOs" expanded="True" />
+              <Node name="Models" expanded="True" />
+              <Node name="StaffManagement.Tests" expanded="True">
+                <Node name="obj" expanded="True">
+                  <Node name="Debug" expanded="True">
+                    <Node name="net6.0" expanded="True" />
+                  </Node>
+                </Node>
+              </Node>
+              <Node name="appsettings.json" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.Debugger.WatchPad">
+        <State />
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+</Properties>
